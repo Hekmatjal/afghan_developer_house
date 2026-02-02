@@ -3,7 +3,7 @@ import Header from '../common/Header'
 import Footer from '../common/Footer';
 import blogone from '../../assets/images/laravel.webp';
 import blogsecond from '../../assets/images/mobile.jpg';
-import blogthree from '../../assets/images/networ.jpg';
+import blogthree from '../../assets/images/pexels-pixabay-220453.jpg';
 
 const Blog = () => {
   return (

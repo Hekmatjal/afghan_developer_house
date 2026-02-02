@@ -8,7 +8,7 @@ const Header = () => {
                 <div className="container py-3">
                     <Navbar expand="lg" >
 
-                        <Navbar.Brand href="#home" className='logo'><span>AFGHAN </span>DEVELOPER HOUSE</Navbar.Brand>
+                        <Navbar.Brand href="#home" className='logo'><span>AFGHAN </span><span className='web-title'>DEVELOPER HOUSE</span></Navbar.Brand>
                         <Navbar.Toggle aria-controls="basic-navbar-nav" />
                         <Navbar.Collapse id="basic-navbar-nav">
                             <Nav className="ms-auto">
